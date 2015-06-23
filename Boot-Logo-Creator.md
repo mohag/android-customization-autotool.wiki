@@ -13,9 +13,13 @@ Module Status: Complete (Status Legend)
 
 # Images to Accompany Tutorial:
 Initial Out-of-the-Box View
+![Initial Out-of-the-Box View](https://github.com/mohag/android-customization-autotool/raw/master/docs/BootLogoCreatorWalkthrough/1.png)
 
 Saving the logo in Photoshop (notice how it isn't flipped)
+![Saving the logo in Photoshop](https://github.com/mohag/android-customization-autotool/raw/master/docs/BootLogoCreatorWalkthrough/2.png)
 
 Dragging the file into the program window
+![Dragging the file into the program window](https://github.com/mohag/android-customization-autotool/raw/master/docs/BootLogoCreatorWalkthrough/3.png)
 
 The completed program output. Boot Logo Zip is now on my SD card
+![The completed program output.](https://github.com/mohag/android-customization-autotool/raw/master/docs/BootLogoCreatorWalkthrough/4.png)
