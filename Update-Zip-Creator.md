@@ -30,3 +30,6 @@ If I get enough interest, I'll fix this module to play nicer with Linux
 1. Drag a folder that is correctly structured (see above) into the command-line window
 1. Follow the on screen instructions
 1. Copy the completed zip to your SD card and flash in Clockwork recovery
+
+# Possibly relevant image
+![Image from repo](https://github.com/mohag/android-customization-autotool/raw/master/docs/UpdateZipWalkthrough/1.png)
